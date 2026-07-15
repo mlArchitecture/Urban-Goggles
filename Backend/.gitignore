@@ -1,0 +1,4 @@
+__pycache__
+.env
+conversations.db-shm
+conversations.db-wal
